@@ -1,5 +1,9 @@
 ﻿# dsh-recent-sync
 
+[English](./README.en.md) | **简体中文**
+
+![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Node](https://img.shields.io/badge/node-%3E%3D20-green.svg) ![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
+
 给 **DeepSeek Harness (DSH) + `dsh-world`** 用的跨窗口记忆同步、跨天关键词召回与错峰定时唤醒插件（严格按世界隔离，绝不串世界）。
 
 ## 核心功能
@@ -19,4 +23,3 @@ dsh plugin --profile desktop add "github:Macumes/dsh-recent-sync#main"
 ## License
 
 MIT
-
