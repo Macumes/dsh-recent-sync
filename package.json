@@ -1,0 +1,34 @@
+{
+  "name": "dsh-recent-sync",
+  "version": "1.0.0",
+  "description": "Cross-window slim memory sync, cross-day keyword history recall, and staggered daytime auto-wakeup with diary watermark for DeepSeek Harness (dsh-world).",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-world",
+    "memory",
+    "rag"
+  ],
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
